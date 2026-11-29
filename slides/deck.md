@@ -2,6 +2,7 @@
 marp: true
 theme: default
 paginate: true
+footer: 'DevFest Kosovo 2026 • [github.com/jasonquekavalon/devfest-kosovo](https://github.com/jasonquekavalon/devfest-kosovo)'
 size: 16:9
 backgroundColor: #0B1020
 color: #F1F5F9
@@ -103,8 +104,13 @@ style: |
     margin-bottom: 24px;
   }
   footer {
-    color: #64748B;
-    font-size: 0.65em;
+    color: #94A3B8;
+    font-size: 0.68em;
+  }
+  a {
+    color: #8AB4F8;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(138, 180, 248, 0.45);
   }
 ---
 
@@ -119,7 +125,8 @@ style: |
 <br>
 
 **For Junior Developers, Builders & Future Enterprise Engineers**  
-*Global CTO Perspective • Live Demo + Open-Source Blueprint*
+*Global CTO Perspective • Live Demo + Open-Source Blueprint*  
+**Repo & Starter Kit:** [github.com/jasonquekavalon/devfest-kosovo](https://github.com/jasonquekavalon/devfest-kosovo)
 
 <!--
 Speaker Notes (00:00):
@@ -625,6 +632,10 @@ Wrap Act 3 and lead straight into the live demo!
 3. Run `after_enterprise_agent` against the exact same attacks
 4. Prove every guardrail holds with automated tests
 
+<br>
+
+**Follow along / clone the demo:** [github.com/jasonquekavalon/devfest-kosovo](https://github.com/jasonquekavalon/devfest-kosovo)
+
 <!--
 Speaker Notes (19:00):
 Switch to Google Antigravity IDE + Terminal! Follow demo/DEMO_RUNBOOK.md.
@@ -802,7 +813,7 @@ Give them something concrete they can start tonight.
 - Google Antigravity `.agents/rules/` & `.agents/skills/`
 - Slide deck & **30-Day Junior FDE Roadmap**
 
-`https://github.com/jasonquekavalon/devfest-kosovo`
+[https://github.com/jasonquekavalon/devfest-kosovo](https://github.com/jasonquekavalon/devfest-kosovo)
 
 </div>
 <div class="card">

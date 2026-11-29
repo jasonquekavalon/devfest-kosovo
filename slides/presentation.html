@@ -122,6 +122,15 @@
 
     ul, ol { padding-left: 24px; display: flex; flex-direction: column; gap: 8px; }
     strong { color: var(--text-strong); }
+    a {
+      color: var(--blue-soft);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(138, 180, 248, 0.45);
+    }
+    a:hover {
+      color: var(--text-strong);
+      border-bottom-color: var(--text-strong);
+    }
 
     code {
       background: rgba(138,180,248,0.14);
@@ -285,7 +294,8 @@
       <h2>How Forward Deployed Engineering &amp; Google Antigravity Pull AI out of "Pilot Purgatory"</h2>
       <p style="margin-top: 14px; color: var(--muted);">
         <strong style="color:#fff;">For Junior Developers, Builders &amp; Future Enterprise Engineers</strong><br />
-        Global CTO Perspective • Live Demo + Open-Source Blueprint
+        Global CTO Perspective • Live Demo + Open-Source Blueprint<br />
+        <strong style="color:#fff;">Repo &amp; Starter Kit:</strong> <a href="https://github.com/jasonquekavalon/devfest-kosovo" target="_blank" rel="noopener">github.com/jasonquekavalon/devfest-kosovo</a>
       </p>
     </section>
 
@@ -632,6 +642,7 @@ this week                        (data sync, auth, lineage)        (Gotham → F
         <li>Run <code>after_enterprise_agent</code> against the exact same attacks</li>
         <li>Prove every guardrail holds with <strong>5 automated tests</strong></li>
       </ol>
+      <p style="margin-top: 8px;"><strong>Follow along / clone the demo:</strong> <a href="https://github.com/jasonquekavalon/devfest-kosovo" target="_blank" rel="noopener">github.com/jasonquekavalon/devfest-kosovo</a></p>
     </section>
 
     <!-- Slide 19 -->
@@ -756,7 +767,7 @@ edge case with the user       MCP Tool + Unit Test            Antigravity agent 
             <li>Google Antigravity <code>.agents/rules/</code> &amp; <code>.agents/skills/</code></li>
             <li>Slide deck &amp; <strong>30-Day Junior FDE Roadmap</strong></li>
           </ul>
-          <p style="margin-top: 10px;"><code>https://github.com/jasonquekavalon/devfest-kosovo</code></p>
+          <p style="margin-top: 12px;"><a href="https://github.com/jasonquekavalon/devfest-kosovo" target="_blank" rel="noopener"><strong>https://github.com/jasonquekavalon/devfest-kosovo</strong></a></p>
         </div>
         <div class="card">
           <h3>Let's Connect &amp; Q&amp;A</h3>
@@ -775,7 +786,11 @@ edge case with the user       MCP Tool + Unit Test            Antigravity agent 
   </aside>
 
   <footer class="hud">
-    <div id="slideCounter">Slide 1 / 27 • Keys: ←/→ Navigate • N Notes • F Fullscreen</div>
+    <div style="display:flex; gap:14px; align-items:center; pointer-events:auto;">
+      <span id="slideCounter">Slide 1 / 27 • Keys: ←/→ Navigate • N Notes • F Fullscreen</span>
+      <span>•</span>
+      <a href="https://github.com/jasonquekavalon/devfest-kosovo" target="_blank" rel="noopener">github.com/jasonquekavalon/devfest-kosovo</a>
+    </div>
     <div class="hud-controls">
       <button type="button" id="prevBtn">← Prev</button>
       <button type="button" id="notesBtn">Notes (N)</button>
