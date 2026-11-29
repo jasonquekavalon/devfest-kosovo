@@ -443,8 +443,53 @@ this week                        (data sync, auth, lineage)        (Gotham → F
       </ul>
     </section>
 
-    <!-- Slide 11 -->
-    <section class="slide" data-notes="10:45 — Era 4: Why Enterprise AI forced Palantir's FDE mindset and Google's SRE rigor to converge in 2026.">
+    <!-- Slide 11: Ontology Demystified -->
+    <section class="slide" data-notes="10:15 — Strip away the scary Greek word! An Ontology is just a shared digital map of how the business works: Objects (Nouns), Links (Arrows), Actions (Verbs), and Rules (Physics). Tie straight to models.py and tools.py in our demo.">
+      <span class="pill green">Buzzword Demystified</span>
+      <h1>What Is an "Ontology"? (In Simple Junior Terms)</h1>
+      <p>Raw databases look like unmarked LEGO bricks (<code>VBAK_04</code>, <code>ORD_HDR_99</code>). An <strong>Ontology</strong> is the <strong>shared digital map of how the business actually works</strong>:</p>
+      <div class="grid4">
+        <div class="card">
+          <h3>1. Objects (Nouns)</h3>
+          <p>Real things people talk about: <code>Order</code>, <code>Customer</code>, <code>Warehouse</code>, <code>RefundClaim</code>.</p>
+        </div>
+        <div class="card">
+          <h3>2. Links (Arrows)</h3>
+          <p>How they connect: <code>Customer</code> → <em>places</em> → <code>Order</code> → <em>ships from</em> → <code>Warehouse</code>.</p>
+        </div>
+        <div class="card">
+          <h3>3. Actions (Verbs)</h3>
+          <p>Allowed operations: <code>issue_refund()</code>, <code>request_human_approval()</code>, <code>reject_claim()</code>.</p>
+        </div>
+        <div class="card">
+          <h3>4. Rules (Physics)</h3>
+          <p>Laws that can't break: <code>&lt;= $100</code> auto-approves; <code>&gt; $100</code> requires human sign-off.</p>
+        </div>
+      </div>
+      <blockquote><strong>Why AI Agents Need It:</strong> Without an Ontology, an LLM guesses against messy tables. With an Ontology, humans and agents speak the <strong>exact same reality</strong>.</blockquote>
+    </section>
+
+    <!-- Slide 12: Human Questions to Map Reality -> Ontology -->
+    <section class="slide" data-notes="11:00 — Never ask an ops manager 'What are your foreign keys and ontology entities?' Sit with coffee and ask 5 plain-English human questions that translate directly into Objects, Links, Actions, Rules, and Tests.">
+      <span class="pill yellow">The Human Superpower of an FDE</span>
+      <h1>Mapping Reality → Ontology: Ask Human Questions</h1>
+      <p><strong>Never ask a business operator:</strong> <em>"What are your entities, foreign keys, and state transitions?"</em> Sit with coffee and ask <strong>5 plain-English questions</strong> instead:</p>
+      <table>
+        <thead>
+          <tr><th>What You Ask Over Coffee (Human)</th><th>What You Quietly Map Into Code (Ontology)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><em>"Walk me through your worst Tuesday—what tabs are open?"</em></td><td><strong>Objects (Nouns)</strong> (<code>Order</code>, <code>Invoice</code>, <code>Ticket</code>)</td></tr>
+          <tr><td><em>"When it breaks, which other spreadsheet do you check?"</em></td><td><strong>Links (Relationships)</strong> across hidden silos</td></tr>
+          <tr><td><em>"What can you approve vs. when do you ping your boss?"</em></td><td><strong>Actions (Verbs)</strong> + <strong>HITL Thresholds</strong></td></tr>
+          <tr><td><em>"What unwritten rule isn't in any company PDF?"</em></td><td><strong>Workspace Rules</strong> (<code>.agents/rules/</code>)</td></tr>
+          <tr><td><em>"What mistake by a Day-1 intern would cost real money?"</em></td><td><strong>Deterministic Guardrails &amp; Unit Tests</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Slide 13 -->
+    <section class="slide" data-notes="11:45 — Era 4: Why Enterprise AI forced Palantir's FDE mindset and Google's SRE rigor to converge in 2026.">
       <span class="pill yellow">Era 4 • 2026</span>
       <h1>The Great Convergence: Why AI Fused Both Playbooks</h1>
       <table>
@@ -730,7 +775,7 @@ edge case with the user       MCP Tool + Unit Test            Antigravity agent 
   </aside>
 
   <footer class="hud">
-    <div id="slideCounter">Slide 1 / 25 • Keys: ←/→ Navigate • N Notes • F Fullscreen</div>
+    <div id="slideCounter">Slide 1 / 27 • Keys: ←/→ Navigate • N Notes • F Fullscreen</div>
     <div class="hud-controls">
       <button type="button" id="prevBtn">← Prev</button>
       <button type="button" id="notesBtn">Notes (N)</button>

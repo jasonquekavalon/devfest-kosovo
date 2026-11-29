@@ -352,6 +352,73 @@ Explain the "gravel road to paved highway" loop — the single most valuable men
 
 ---
 
+<span class="pill green">Buzzword Demystified</span>
+
+# What Is an "Ontology"? (In Simple Junior Terms)
+
+Raw databases look like unmarked LEGO bricks (`VBAK_04`, `ORD_HDR_99`).  
+An **Ontology** is the **shared digital map of how the business actually works**:
+
+<div class="grid4">
+<div class="card">
+
+### 1. Objects (Nouns)
+Real things people talk about: `Order`, `Customer`, `Warehouse`, `RefundClaim`.
+
+</div>
+<div class="card">
+
+### 2. Links (Arrows)
+How they connect: `Customer` → *places* → `Order` → *ships from* → `Warehouse`.
+
+</div>
+<div class="card">
+
+### 3. Actions (Verbs)
+Allowed operations: `issue_refund()`, `request_human_approval()`, `reject_claim()`.
+
+</div>
+<div class="card">
+
+### 4. Rules (Physics)
+Laws that can't break: `amount <= $100` auto-approves; `> $100` requires human sign-off.
+
+</div>
+</div>
+
+<br>
+
+> **Why AI Agents Need It:** Without an Ontology, an LLM guesses against messy tables. With an Ontology, humans and agents speak the **exact same reality**.
+
+<!--
+Speaker Notes (10:15):
+Strip away the scary Greek word! Explain Objects (nouns), Links (arrows), Actions (verbs), and Rules (physics) using the unmarked LEGO bricks analogy. Tie it directly to models.py + tools.py in our demo.
+-->
+
+---
+
+<span class="pill yellow">The Human Superpower of an FDE</span>
+
+# Mapping Reality → Ontology: Ask Human Questions
+
+**Never ask a business operator:** *"What are your entities, foreign keys, and state transitions?"*  
+Sit with coffee and ask **5 plain-English questions** instead:
+
+| What You Ask Over Coffee (Human) | What You Quietly Map Into Code (Ontology) |
+| :--- | :--- |
+| *"Walk me through your worst Tuesday—what tabs are open?"* | **Objects (Nouns)** (`Order`, `Invoice`, `Ticket`) |
+| *"When it breaks, which other spreadsheet do you check?"* | **Links (Relationships)** across hidden silos |
+| *"What can you approve vs. when do you ping your boss?"* | **Actions (Verbs)** + **HITL Thresholds** |
+| *"What unwritten rule isn't in any company PDF?"* | **Workspace Rules** (`.agents/rules/`) |
+| *"What mistake by a Day-1 intern would cost real money?"* | **Deterministic Guardrails & Unit Tests** |
+
+<!--
+Speaker Notes (11:00):
+This is pure gold for juniors: you don't need 10 years of experience to ask curious, human questions. Listening well and translating messy reality into clean Nouns, Links, Actions, and Rules IS Forward Deployed Engineering.
+-->
+
+---
+
 <span class="pill yellow">Era 4 • 2026</span>
 
 # The Great Convergence: Why AI Fused Both Playbooks

@@ -13,7 +13,7 @@ This repository accompanies the DevFest Kosovo session exploring the **30-year e
 | Path | Description |
 | :--- | :--- |
 | [talk/outline-and-script.md](talk/outline-and-script.md) | Full 32-minute speaker script, timing map, historical notes, and Q&A bank |
-| [slides/deck.md](slides/deck.md) | 25-slide Marp presentation source (exportable to PDF/PPTX/HTML) |
+| [slides/deck.md](slides/deck.md) | 27-slide Marp presentation source (exportable to PDF/PPTX/HTML) |
 | [slides/presentation.html](slides/presentation.html) | Zero-dependency standalone HTML slideshow (open directly in any browser) |
 | [demo/DEMO_RUNBOOK.md](demo/DEMO_RUNBOOK.md) | Step-by-step live stage script + offline fallback guide |
 | [demo/before_pilot_chatbot.py](demo/before_pilot_chatbot.py) | The "Pilot Purgatory" anti-pattern (loses $4,590 on 3 Monday-morning events) |
@@ -60,8 +60,31 @@ uv run --with pytest pytest -v
 
 1. **1990s–2000s (Consultancy / ERP Era):** Multi-year specs thrown over the wall; engineers isolated from end users.
 2. **2000s–2010s (The Google Playbook):** Planet-scale APIs, self-serve cloud, and **SRE** (deterministic reliability, error budgets, automation over toil).
-3. **2005–2020s (The Palantir Playbook):** Birth of **Forward Deployed Engineers ("Deltas")**—embedding engineers in messy real-world environments and turning **"gravel roads into paved highways"** (Gotham → Foundry → AIP).
+3. **2005–2020s (The Palantir Playbook):** Birth of **Forward Deployed Engineers ("Deltas")**—embedding engineers in messy real-world environments, mapping company reality into an **Ontology**, and turning **"gravel roads into paved highways"** (Gotham → Foundry → AIP).
 4. **2026 (The Convergence):** Enterprise AI fuses Palantir's field-embedded FDE mindset with Google's SRE rigor—supercharged by **Google Antigravity** (agent-first IDE, Antigravity 2.0, CLI, Rules, Skills, MCP & Terminal Sandbox).
+
+---
+
+## What Is an "Ontology"? (Junior Cheat Sheet)
+
+Don't let the fancy Greek word intimidate you. A company's raw database looks like unmarked LEGO bricks (`VBAK_04`, `ORD_HDR_99`). An **Ontology** is simply the **shared digital map of how the business actually works**, made of 4 simple pieces:
+
+- **Objects (Nouns):** Real things people talk about (`Order`, `Customer`, `Warehouse`, `RefundClaim`) → see [`demo/after_enterprise_agent/models.py`](demo/after_enterprise_agent/models.py).
+- **Links (Arrows):** How those things connect (`Customer` *places* `Order` → *ships from* `Warehouse`).
+- **Actions (Verbs):** The legal operations allowed on them (`lookup_order`, `execute_refund`, `request_human_approval`) → see [`demo/after_enterprise_agent/tools.py`](demo/after_enterprise_agent/tools.py).
+- **Rules (Physics):** Invariants that never bend (idempotency, PII redaction, `$100` HITL gate) → see [`demo/.agents/rules/enterprise-guardrails.md`](demo/.agents/rules/enterprise-guardrails.md).
+
+### How to Map Reality → Ontology (5 Human Questions to Ask Over Coffee)
+
+Never walk up to an operations manager and ask *"What are your database entities and foreign keys?"* Ask human questions and translate the answers into code:
+
+| Human Question | What You Map Into Your Ontology |
+| :--- | :--- |
+| *"Walk me through your worst Tuesday morning—what tabs are open on your screen?"* | **Objects (Nouns)** |
+| *"When something breaks, what other spreadsheet or app do you open to double-check it?"* | **Links (Relationships)** across hidden silos |
+| *"What can you approve yourself vs. when do you have to message your boss?"* | **Actions (Verbs)** + **HITL Guardrail Thresholds** |
+| *"What's the unwritten rule everyone knows that isn't written in any PDF?"* | **Workspace Rules** (`.agents/rules/`) |
+| *"If a Day-1 intern sat in your chair today, what mistake would cost real money?"* | **Deterministic Guardrails & Unit Tests** |
 
 ---
 

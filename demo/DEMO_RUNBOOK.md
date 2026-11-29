@@ -76,4 +76,4 @@ python3 -m unittest discover -s after_enterprise_agent/tests -v
 ## Emergency Offline Fallback (If Conference Wi-Fi Dies Completely)
 1. **Do NOT panic.** `before_pilot_chatbot.py`, `python3 -m after_enterprise_agent.cli`, and `python3 -m unittest` require **zero internet**.
 2. Skip the live Antigravity Chat prompt in Step 2; instead, walk directly through `.agents/rules/enterprise-guardrails.md` and `after_enterprise_agent/workflow.py` in the IDE editor and narrate how Antigravity's Planning Mode + Workspace Rules enforce those invariants before every PR.
-3. Optional backup slide in `slides/deck.md` (Slide 19) contains the exact formatted terminal output in case the projector dongle fails entirely.
+3. Optional backup slide in `slides/deck.md` (Slide 21) contains the exact formatted terminal output in case the projector dongle fails entirely.

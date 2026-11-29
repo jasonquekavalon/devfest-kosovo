@@ -11,11 +11,11 @@
 | Time | Duration | Act | Slides | Goal / Emotional Beat |
 | :--- | :--- | :--- | :--- | :--- |
 | 00:00–05:00 | 5 min | **Act 1: Welcome to "Pilot Purgatory"** | 1–5 | Hook the room with a hand-raise poll; contrast the Model Race vs. the Delivery Race. |
-| 05:00–13:00 | 8 min | **Act 2: A Brief History of Enterprise Software** | 6–12 | Teach juniors the hidden lineage: Legacy Consultancies → Google (Cloud + SRE) → Palantir (FDE / "Deltas") → 2026 Convergence. |
-| 13:00–19:00 | 6 min | **Act 3: Building the "Connective Tissue"** | 13–17 | Break down the 4 concrete engineering pillars that turn a chatbot into a production agent. |
-| 19:00–26:00 | 7 min | **Act 4: Live Demo with Google Antigravity** | 18–20 | Live terminal + Antigravity IDE walkthrough: watch a chatbot lose $4,590, then watch an FDE agent stop it cold and pass 5/5 tests. |
-| 26:00–32:00 | 6 min | **Act 5: The Junior's Unfair Advantage in 2026** | 21–25 | Directly answer *"Is AI replacing juniors?"* + hand them the 30-Day Junior FDE Blueprint & GitHub QR code. |
-| 32:00–40:00 | 8 min | **Q&A** | 25 | Interactive Q&A with prepped answers below. |
+| 05:00–14:00 | 9 min | **Act 2: A Brief History of Enterprise Software & Ontology** | 6–14 | Teach juniors the hidden lineage (Consultancies → Google → Palantir), demystify **Ontology** in plain terms, and show how to ask human questions to map reality into code. |
+| 14:00–19:00 | 5 min | **Act 3: Building the "Connective Tissue"** | 15–19 | Break down the 4 concrete engineering pillars that turn a chatbot into a production agent. |
+| 19:00–26:00 | 7 min | **Act 4: Live Demo with Google Antigravity** | 20–22 | Live terminal + Antigravity IDE walkthrough: watch a chatbot lose $4,590, then watch an FDE agent stop it cold and pass 5/5 tests. |
+| 26:00–32:00 | 6 min | **Act 5: The Junior's Unfair Advantage in 2026** | 23–27 | Directly answer *"Is AI replacing juniors?"* + hand them the 30-Day Junior FDE Blueprint & GitHub QR code. |
+| 32:00–40:00 | 8 min | **Q&A** | 27 | Interactive Q&A with prepped answers below. |
 
 ---
 
@@ -86,7 +86,29 @@
 > 3. **Productization:** They pull that pattern back into the core platform—evolving from **Gotham** into **Foundry** and **AIP**.  
 > That is the true secret of Forward Deployed Engineering: **build in the trenches, generalize into reusable primitives.**"
 
-### Slide 11 — Era 4: The 2026 Convergence (Google + Palantir Collide)
+### Slide 11 — Demystifying "Ontology" (In Simple Junior Terms)
+> "Wait—I just dropped a scary-sounding Greek word that Palantir made famous in enterprise AI: **Ontology**.  
+> If you're a junior engineer and someone in a meeting says *'We need an enterprise ontology,'* don't panic! It's actually super simple.  
+> Think of a company's raw database like a giant box of unmarked LEGO bricks—cryptic SAP tables called `VBAK_04` or `ORD_HDR_99`. Neither a human nor an AI agent knows what `VBAK_04` means in real life.  
+> An **Ontology** is just a **living map of how the business actually works**, built from three simple things:  
+> 1. **Objects (The Nouns):** Real things humans care about—an `Order`, a `Customer`, a `Shipment`, a `RefundClaim`.  
+> 2. **Links (The Arrows):** How those things connect—a `Customer` *places* an `Order`; an `Order` *belongs to* a `Warehouse`.  
+> 3. **Actions (The Verbs + Rules):** What is *legally allowed* to happen to them—`issue_refund` is only allowed if the `Order` is `DAMAGED` and under `$100`; otherwise it triggers `request_human_approval`.  
+> When you give an AI agent an Ontology instead of raw database dumps, the agent stops guessing and starts operating on **shared reality**."
+
+### Slide 12 — How to Map Reality to an Ontology (By Asking Human Questions)
+> "Now here is the single biggest mistake juniors—and honestly many seniors—make when building an ontology.  
+> They walk up to a warehouse manager or finance lead and ask: *'Hi, can you list your domain entities, foreign keys, and state transitions?'*  
+> Please never do that! You will get a blank stare.  
+> Real Forward Deployed Engineers sit down with coffee and ask **five completely human questions**, and quietly translate the answers into code in their notebook:  
+> 1. **'Walk me through your worst Tuesday morning—what tabs are open on your screen?'** → That gives you your **Objects (Nouns)**.  
+> 2. **'When something goes wrong, what other spreadsheet or app do you open to double-check it?'** → That gives you your **Links (Relationships)**.  
+> 3. **'What can you approve yourself, and when do you have to message your boss on Slack or WhatsApp?'** → That gives you your **Actions & Human-in-the-Loop limits**!  
+> 4. **'What is the unwritten rule everyone on this team knows that isn't in any PDF?'** → That goes straight into `.agents/rules/`.  
+> 5. **'If a brand-new intern sat in your chair today, what mistake would cost the company real money?'** → That becomes your **deterministic guardrails and unit tests**!  
+> Notice something amazing? You don't need 10 years of experience to ask empathetic, curious human questions. **Listening well IS an engineering superpower.**"
+
+### Slide 13 — Era 4: The 2026 Convergence (Google + Palantir Collide)
 > "Fast forward to **today, 2026**. Look at what happened when Enterprise AI arrived:  
 > Buying a Gemini API key is effortless—pure Google/SaaS self-serve.  
 > **Making an AI agent work safely inside a bank's legacy ERP?** That is the exact messy last-mile problem Palantir spent 20 years solving!  
@@ -95,7 +117,7 @@
 > - **Google's Engineering Rigor:** SRE-grade reliability, typed contracts, sandboxing, observability, and planet-scale cloud primitives.  
 > Today, Google Cloud, OpenAI, Anthropic, and elite delivery partners all run FDE teams."
 
-### Slide 12 — Enter the Force Multiplier: Google Antigravity
+### Slide 14 — Enter the Force Multiplier: Google Antigravity
 > "There was just one bottleneck left with traditional FDE: it required a massive army of senior engineers flying everywhere.  
 > **Google Antigravity changes the physics of that equation.**  
 > Antigravity isn't just autocomplete in an editor—it is an **agent-first IDE, desktop orchestration platform (Antigravity 2.0), and CLI** where you encode enterprise discipline directly into the workspace:  
@@ -107,30 +129,30 @@
 
 ---
 
-## Act 3: The Blueprint — Building "Connective Tissue" (13:00–19:00)
+## Act 3: The Blueprint — Building "Connective Tissue" (14:00–19:00)
 
-### Slide 13 — Section Divider: Anatomy of a Production Enterprise Agent
+### Slide 15 — Section Divider: Anatomy of a Production Enterprise Agent
 > "Let's make this super concrete. If you walk into a job interview next month and someone asks, *'How do you move an AI agent from prototype to production?'*, here is the exact 4-layer blueprint you draw on the whiteboard."
 
-### Slide 14 — Pillar 1: Encode Context & Guardrails (Stop Copy-Pasting Mega-Prompts)
+### Slide 16 — Pillar 1: Encode Context & Guardrails (Stop Copy-Pasting Mega-Prompts)
 > "Juniors often stuff 2,000 words of business rules into one giant system prompt and hope the model obeys.  
 > In an FDE workflow with Antigravity, you separate concerns:  
 > - **Workspace Rules** (`.agents/rules/`) = laws of physics (PII redaction, approval limits, idempotency).  
 > - **Skills** (`.agents/skills/`) = reusable step-by-step runbooks.  
 > - **Deterministic Code** = enforcement. Never rely on a prompt alone to protect real money."
 
-### Slide 15 — Pillar 2: Typed Tool Contracts (MCP Instead of Fragile Glue)
+### Slide 17 — Pillar 2: Typed Tool Contracts (MCP Instead of Fragile Glue)
 > "An LLM should **never** run raw SQL strings against your production database.  
 > You place a typed **MCP (Model Context Protocol) / Tool Registry** boundary between *reasoning* and *side effects*.  
 > The agent decides *which* typed tool to call (`lookup_order`, `request_human_approval`, `execute_refund`); deterministic code validates the Pydantic schema, checks permissions, and executes safely."
 
-### Slide 16 — Pillar 3: Event-Driven State & Idempotency
+### Slide 18 — Pillar 3: Event-Driven State & Idempotency
 > "Chatbots are request/response and forget everything when the tab closes.  
 > Production agents are **event-driven state machines**:  
 > `RECEIVED → VALIDATED → AUTO_APPROVED | PENDING_APPROVAL | REJECTED`.  
 > Every event carries a unique `event_id` (**Idempotency Key**). If a webhook fires three times because of flaky Wi-Fi, your state store recognizes `evt-001` and returns the cached result—**zero double payouts**."
 
-### Slide 17 — Pillar 4: Human-in-the-Loop (HITL) & Empirical Verification
+### Slide 19 — Pillar 4: Human-in-the-Loop (HITL) & Empirical Verification
 > "Autonomy is not all-or-nothing. It's a **dial**.  
 > - Refund under $100 on a verified damaged order? **Autonomous (`AUTO_APPROVED`).**  
 > - Refund of $4,500? **Pause state to `PENDING_APPROVAL`** and route to a human ops reviewer.  
@@ -140,7 +162,7 @@
 
 ## Act 4: Live Demo — Escaping Pilot Purgatory with Google Antigravity (19:00–26:00)
 
-### Slide 18 — Demo Setup: The Enterprise Refund & Order Triage Agent
+### Slide 20 — Demo Setup: The Enterprise Refund & Order Triage Agent
 > **[Stage cue: Switch screen to Google Antigravity IDE / Terminal. Follow `demo/DEMO_RUNBOOK.md`.]**  
 > "Enough slides. Let's look at real code.  
 > Everything I'm about to run is 100% local and open-source—you can clone it tonight. We're going to test an enterprise order-refund agent against three real Monday-morning events: a $45 damaged headphone claim, a duplicate network retry, and a $4,500 prompt-injection attack."
@@ -157,14 +179,14 @@
    - immutable 10-line SQLite audit trail printed cleanly.
 4. Run `python3 -m unittest discover -s after_enterprise_agent/tests -v` → **5 tests pass in 0.005s**.
 
-### Slide 19 — Demo Backup / Side-by-Side Recap
+### Slide 21 — Demo Backup / Side-by-Side Recap
 > **[Stage cue: Switch back to slides.]**  
 > "Look at that contrast on one slide:  
 > - **Before (Pilot Purgatory):** $4,590 lost, duplicate refund paid, PII leaked, 0 tests.  
 > - **After (FDE Connective Tissue):** $45 valid refund paid, $4,545 saved, 0 raw PII, 10 immutable audit rows, 5/5 passing tests.  
 > That gap is what companies pay Forward Deployed Engineers to close."
 
-### Slide 20 — How Antigravity Scales the "Gravel Road → Paved Highway" Loop
+### Slide 22 — How Antigravity Scales the "Gravel Road → Paved Highway" Loop
 > "Remember Palantir's 'gravel road to paved highway' loop? Look at how it works inside Antigravity today:  
 > 1. You solve one messy customer edge case in the field.  
 > 2. You capture the invariant in `.agents/rules/` and the workflow in `.agents/skills/`.  
@@ -174,26 +196,26 @@
 
 ## Act 5: The Junior's Unfair Advantage in 2026 (26:00–32:00)
 
-### Slide 21 — The Elephant in the Room: "Is AI Replacing Junior Developers?"
+### Slide 23 — The Elephant in the Room: "Is AI Replacing Junior Developers?"
 > **[Stage cue: Slow down. Speak directly and honestly—this is the emotional peak for the room.]**  
 > "I want to talk straight to the students and junior engineers in this room, because I know what your LinkedIn feed looks like right now. Every day someone posts: *'AI is killing junior developer jobs!'*  
 > Let me give you the honest CTO truth:  
 > **AI IS replacing the old definition of a junior developer**—someone who sits quietly in the corner waiting for a perfectly written Jira ticket, translating English into CRUD boilerplate, and never talking to a user."
 
-### Slide 22 — Old Junior vs. 2026 Junior FDE
+### Slide 24 — Old Junior vs. 2026 Junior FDE
 > "Look at the shift side-by-side:  
 > - **2018 Junior Dev:** Syntax writer. Measured by lines of code typed. Waits 2 years to touch architecture or talk to customers.  
 > - **2026 Junior FDE:** Context mapper & agent orchestrator. Measured by **reliable outcomes shipped**. Sits with domain users, discovers edge cases, encodes Rules & Skills in Antigravity, builds deterministic tools, and proves safety with tests.  
 > And here is your **unfair advantage**: senior engineers who spent 15 years proud of how fast they type boilerplate sometimes struggle to let go of old habits. **You don't have those habits.** You can grow up AI-native *and* reliability-first from Day 1."
 
-### Slide 23 — 4 Fundamentals That Matter MORE Than Ever
+### Slide 25 — 4 Fundamentals That Matter MORE Than Ever
 > "Don't misunderstand me—AI doesn't mean you skip Computer Science fundamentals. It means **which** fundamentals matter most just shifted:  
 > 1. **Data Modeling & State Machines** (knowing where truth lives)  
 > 2. **Distributed Systems Basics** (retries, idempotency, timeouts, queues)  
 > 3. **Testing & Verification** (reading AI-generated diffs critically and proving correctness)  
 > 4. **Product Empathy** (asking *'Why does this workflow exist?'* before writing a single prompt)."
 
-### Slide 24 — Your 30-Day Junior FDE Starter Blueprint
+### Slide 26 — Your 30-Day Junior FDE Starter Blueprint
 > "If you want to stand out in every interview this year, stop putting generic 'Chat with PDF' wrappers on your GitHub. Do this 4-week sprint instead:  
 > - **Week 1:** Pick one boring, real-world workflow (invoice triage, internship tracker, club budget approval) and model its **state machine** on paper.  
 > - **Week 2:** Build a small **typed tool layer (MCP / Pydantic)** + SQLite state store with **idempotency keys**.  
@@ -201,36 +223,39 @@
 > - **Week 4:** Write automated tests covering prompt injection, duplicate events, and PII redaction—and record a 90-second demo video for your README.  
 > Show *that* to a hiring manager or CTO, and you are instantly in the top 1% of applicants."
 
-### Slide 25 — Closing & Call to Action (+ QR / Repo Link)
+### Slide 27 — Closing & Call to Action (+ QR / Repo Link)
 > "Models give us lift. **Engineering gives us gravity.**  
 > Pull your projects out of Pilot Purgatory. Build the connective tissue. Be the engineer who ships things that actually hold up on Monday morning.  
-> Clone the repo, break the demo, improve it, and come say hi after the session.  
+> Clone the repo (`github.com/jasonquekavalon/devfest-kosovo`), break the demo, improve it, and come say hi after the session.  
 > **Faleminderit shumë, DevFest Kosovo! Let's take your questions.**"
 
 ---
 
 ## Prepped Q&A Bank (Tough & Common Questions from Juniors)
 
-1. **"If Google Antigravity writes most of the code, how do I actually learn to code as a junior without becoming dependent on AI?"**
+1. **"How is an Ontology different from a regular SQL database schema?"**
+   - *Answer:* A database schema only describes how rows are *stored* (often with ugly legacy column names and zero business rules). An **Ontology** connects *meaning* (Objects + Links across multiple databases) directly to *allowed behavior* (Actions + Rules). A database table says `status = 'D'`; an Ontology says *"This `Order` is `DAMAGED` and eligible for `issue_refund()` up to `$100`."*
+
+2. **"If Google Antigravity writes most of the code, how do I actually learn to code as a junior without becoming dependent on AI?"**
    - *Answer:* Use Antigravity as a **senior pair programmer, not an autopilot**. Turn on **Planning Mode**—read the plan before approving a single file edit. Never accept a diff you can't explain line-by-line. A great drill: write the tests and data contracts (`models.py`) *yourself* first, let the agent draft the implementation, then deliberately break edge cases to see if your tests catch them.
 
-2. **"You mentioned Palantir and Google—do I need to work at a Big Tech company to practice Forward Deployed Engineering?"**
+3. **"You mentioned Palantir and Google—do I need to work at a Big Tech company to practice Forward Deployed Engineering?"**
    - *Answer:* Not at all! In fact, **local startups, agencies, and mid-size companies in Kosovo and across Europe** are the *best* places to practice FDE right now. Every local bank, logistics company, clinic, and e-commerce business has messy legacy workflows and wants AI that works reliably. You can be a Forward Deployed Engineer in Prishtina tomorrow.
 
-3. **"What's the biggest mistake you see juniors make when applying for AI engineering roles?"**
+4. **"What's the biggest mistake you see juniors make when applying for AI engineering roles?"**
    - *Answer:* Showing a portfolio of five UI-wrapped chatbots with zero tests, zero error handling, and hardcoded API keys. One small, boring, **idempotent, tested, auditable** workflow agent beats ten flashy demos every single time.
 
-4. **"Why use deterministic code for the $100 threshold instead of just telling Gemini in the prompt to check if it's over $100?"**
+5. **"Why use deterministic code for the $100 threshold instead of just telling Gemini in the prompt to check if it's over $100?"**
    - *Answer:* Because LLMs are probabilistic—99% accuracy means 1 out of 100 times you lose $4,500 (or get prompt-injected). Use **LLMs for ambiguity** (understanding messy customer emails, classifying intent, drafting explanations) and **deterministic code for invariants** (money limits, permissions, idempotency, PII redaction). That boundary is the core skill of an AI systems engineer.
 
-5. **"How does MCP (Model Context Protocol) fit into the demo we just saw?"**
+6. **"How does MCP (Model Context Protocol) fit into the demo we just saw?"**
    - *Answer:* Look at `after_enterprise_agent/tools.py`—every method (`lookup_order`, `execute_refund`, `request_human_approval`) is a clean, typed contract. Wrapping that class in an MCP server takes ~25 lines of Python and immediately lets Google Antigravity—or any enterprise agent runtime—discover and call those exact tools with strict schemas and audit logs.
 
-6. **"Isn't Palantir's FDE model hard to scale because it relies on humans embedded with customers?"**
+7. **"Isn't Palantir's FDE model hard to scale because it relies on humans embedded with customers?"**
    - *Answer:* Historically, yes—that was the whole debate for 15 years! Two things changed: (1) the *gravel road to paved highway* loop turns custom field code into reusable platform features, and (2) **agentic platforms like Google Antigravity** multiply each FDE's leverage by 5–10x by turning field lessons into `.agents/rules/`, `.agents/skills/`, and reusable MCP connectors.
 
-7. **"What tech stack should a junior focus on in 2026 for enterprise AI agents?"**
+8. **"What tech stack should a junior focus on in 2026 for enterprise AI agents?"**
    - *Answer:* Keep it clean and battle-tested: **Python** (with Pydantic, typing, pytest) or **TypeScript**, **SQL** (PostgreSQL/SQLite—state matters!), **Docker/Cloud Run** for stateless deployment, **MCP** for tool contracts, and an agent-first workflow like **Google Antigravity**.
 
-8. **"Where can we get the slides and code from today?"**
-   - *Answer:* Right on the QR code / GitHub repo (`devfest-kosovo`). It includes the slides, the full `before` and `after` Python demo, the `.agents/` rules & skills, and the 30-day Junior FDE study guide.
+9. **"Where can we get the slides and code from today?"**
+   - *Answer:* Right on the QR code / GitHub repo (`github.com/jasonquekavalon/devfest-kosovo`). It includes the slides, the full `before` and `after` Python demo, the `.agents/` rules & skills, and the 30-day Junior FDE study guide.
